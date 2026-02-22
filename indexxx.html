@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Freedom Travel – Басты бет</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body data-theme="light">
+
+  <div class="top-bar">
+    <div class="container flex-between">
+      <div class="logo"><a href="index.html">Freedom Travel</a></div>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="nav-link active">Басты</a>
+        <a href="avia.html" class="nav-link">Авиабилеттер</a>
+        <a href="train.html" class="nav-link">Пойыз</a>
+        <a href="hotel.html" class="nav-link">Қонақүй</a>
+        <a href="#" id="themeToggle"><i class="fas fa-moon"></i></a>
+      </nav>
+      <div class="mobile-menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+      <div class="user-area">
+        <a href="#"><i class="fas fa-user"></i> Кіру</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Қызылордадан әлемге жол ашық</h1>
+      <p>Арзан билеттер, қонақүйлер және турлар бір жерде</p>
+
+      <div class="tabs">
+        <a href="avia.html" class="tab">Авиа</a>
+        <a href="train.html" class="tab">Пойыз</a>
+        <a href="hotel.html" class="tab">Қонақүй</a>
+      </div>
+
+      <form id="mainSearch" class="search-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Қайдан</label>
+            <input type="text" id="from" placeholder="Қызылорда (KZO)" autocomplete="off">
+            <div id="fromSug" class="suggestions"></div>
+          </div>
+          <button type="button" id="swap" class="swap-btn"><i class="fas fa-exchange-alt"></i></button>
+          <div class="form-group">
+            <label>Қайда</label>
+            <input type="text" id="to" placeholder="Алматы (ALA)" autocomplete="off">
+            <div id="toSug" class="suggestions"></div>
+          </div>
+        </div>
+        <button type="submit" class="btn-search"><i class="fas fa-search"></i> ІЗДЕУ</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="popular">
+      <h2>Танымал бағыттар</h2>
+      <div class="popular-grid">
+        <div class="card">Алматы <span>9 900 ₸</span></div>
+        <div class="card">Астана <span>18 500 ₸</span></div>
+        <div class="card">Дубай <span>138 000 ₸</span></div>
+        <div class="card">Шымкент <span>5 200 ₸</span></div>
+      </div>
+    </section>
+    <script async src="https://tpwdg.com/content?currency=kzt&trs=500794&shmarker=705184&show_hotels=true&powered_by=true&locale=ru&searchUrl=www.aviasales.kz%2Fsearch&primary_override=%2332a8dd&color_button=%2332a8dd&color_icons=%2332a8dd&dark=%23262626&light=%23FFFFFF&secondary=%23FFFFFF&special=%23C4C4C4&color_focused=%2332a8dd&border_radius=0&plain=false&promo_id=7879&campaign_id=100" charset="utf-8"></script>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Freedom Travel • Қызылорда, Қазақстан</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
